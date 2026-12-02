@@ -24,8 +24,7 @@ scripts/instalar_zookeeper.sh # Etapa 1: instala Java, extrai e configura o ZooK
 scripts/teste1_individual.sh  # Teste 1: 1 cliente
 scripts/teste2_concorrente.sh # Teste 2: 3 clientes concorrentes
 scripts/extra_sem_lock.sh     # Contraprova: 3 clientes SEM lock (mostra a condição de corrida)
-docs/comandos_zkcli.md        # comandos da Etapa 1 (zkCli.sh)
-docs/roteiro_video.md         # roteiro do vídeo (10-15 min)
+ROTEIRO_APRESENTACAO.md       # passo a passo do vídeo, com todos os comandos e a aba de cada um
 ```
 
 ## Etapa 1: instalação e configuração
@@ -42,7 +41,7 @@ zkServer.sh status
 zkCli.sh -server 127.0.0.1:2181   # 3. conecta com o cliente de linha de comando
 ```
 
-Dentro do `zkCli.sh` (itens 4 e 5), veja [docs/comandos_zkcli.md](docs/comandos_zkcli.md):
+Dentro do `zkCli.sh` (itens 4 e 5). O passo a passo completo está em [ROTEIRO_APRESENTACAO.md](ROTEIRO_APRESENTACAO.md):
 
 ```
 create /trabalho "ola zookeeper"   # 4. cria um znode
